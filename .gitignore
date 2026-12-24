@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Build / output
+out/
+out2/
+dist/
+build/
+*.tar.gz
+transcripts*.tar.gz
+
+# Tooling / editor
+node_modules/
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets / local state (never commit)
+.env
+.env.*
+*.key
+*.pem
+wallet.json
+credentials
